@@ -2,7 +2,6 @@
     padding: 0;
     margin: 0;
     box-sizing: border-box;
-   /* Свойства для сброса начальных стилей элементов */
 }
 
 body {
@@ -13,46 +12,39 @@ body {
 header {
     background-color: #2965F1;
     padding: 23px 0;
-    /* Стили для хедера */
 }
 
 header span {
     font-size: 20px;
     font-weight: 700;
     color: #ffffff;
-    /* Стили для текста в хедере IT-INCUBATOR */
 }
 
 .main-section {
     background-color: #fafaff;
     padding: 60px 0;
     min-height: 1vh;
-    /* Стили для первой секции */
 }
 
 .main-title {
     font-weight: 700;
     font-size: 48px;
     margin-bottom: 20px;
-    /* Стили для заголовка в первой секции */
 }
 
 .main-text {
     font-weight: 400;
     font-size: 18px;
-    /* Стили для текста в первой секции */
 }
 
 .main-image {
     max-width: 715px;
-    /* Стили для изображения в первой секции */
 }
 
 
 .about-section {
     background-color: #FFFFFF;
     padding: 100px 0;
-    /* Стили для второй секции */
 }
 
 select {
@@ -66,7 +58,6 @@ select {
     background-repeat: no-repeat;
     background-position: right 14px center;
     appearance: none;
-    /* Стили для выпадающего списка */
 }
 
 .section-title {
